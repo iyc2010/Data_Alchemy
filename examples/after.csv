@@ -1,3 +1,0 @@
-team,season,total_offense_yards,points_scored,turnover_margin,summary,anomaly_score,is_anomaly
-Alabama,2025,520,42,2,Strong offensive showing with efficient scoring.,0.25,False
-Alabama,2025,750,63,5,"Explosive offensive performance, dominant victory.",0.85,True
