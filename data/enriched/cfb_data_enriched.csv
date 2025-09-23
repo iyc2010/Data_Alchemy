@@ -1,0 +1,3 @@
+team,season,summary,anomaly_score,is_anomaly
+Alabama,2025,Strong offensive showing with 520 yards and efficient scoring.,0.25,False
+Georgia,2025,Solid yardage but defensive struggles led to loss.,0.45,False
